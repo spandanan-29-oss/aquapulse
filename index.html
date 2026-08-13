@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AquaPulse — Smart Water Bottle for Students</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">AquaPulse</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h2 class="hero-title">Stay Hydrated. Stay Sharp.</h2>
+          <p class="lead">AquaPulse is a smart, durable water bottle made for university life — reminders, intake tracking, and a compact design that fits your backpack and your schedule.</p>
+          <p class="meta">12 hours battery • BPA-free • 500ml</p>
+          <a class="btn primary" href="#pricing">Buy Now — $29</a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Simple illustrative SVG -->
+          <svg width="240" height="320" viewBox="0 0 240 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#3ddcff"/>
+                <stop offset="1" stop-color="#2a9df4"/>
+              </linearGradient>
+            </defs>
+            <rect rx="24" width="240" height="320" fill="#f4fbff"/>
+            <g transform="translate(20,20)">
+              <ellipse cx="100" cy="190" rx="60" ry="80" fill="url(#g)" opacity="0.95"/>
+              <circle cx="100" cy="120" r="12" fill="#fff" opacity="0.6"/>
+              <rect x="82" y="40" width="36" height="30" rx="6" fill="#2a9df4"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <h3>Product Features</h3>
+        <div class="grid features-grid">
+          <article class="card">
+            <h4>Smart Reminders</h4>
+            <p>Gentle LED & vibration nudges to remind you to sip during long lectures or study sessions.</p>
+          </article>
+
+          <article class="card">
+            <h4>Hydration Tracking</h4>
+            <p>Track daily intake via the companion app or built-in indicator — set goals and stay on target.</p>
+          </article>
+
+          <article class="card">
+            <h4>Durable & Lightweight</h4>
+            <p>BPA-free materials and a compact 500ml form that fits most cup holders and backpacks.</p>
+          </article>
+
+          <article class="card">
+            <h4>Long Battery</h4>
+            <p>USB-C rechargeable battery that lasts up to 12 hours on moderate use.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="section benefits">
+      <div class="container">
+        <h3>Benefits for Students</h3>
+        <ul class="benefit-list">
+          <li><strong>Improve Focus:</strong> Staying hydrated supports concentration during classes and exams.</li>
+          <li><strong>Save Time:</strong> Smart reminders reduce the need to track intake manually.</li>
+          <li><strong>Eco-Friendly:</strong> Reusable bottle that replaces single-use plastic bottles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div class="container pricing-grid">
+        <div>
+          <h3>Pricing</h3>
+          <p class="price">$29 <span class="price-sub">one-time</span></p>
+          <p class="small">Free campus pickup or low-cost shipping. Student discount available at checkout.</p>
+        </div>
+        <div class="buy-card">
+          <p class="buy-cta">Ready to get started?</p>
+          <a class="btn primary large" href="#" role="button">Buy Now — $29</a>
+          <p class="tiny">30-day money-back guarantee • 1-year limited warranty</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> AquaPulse — Smart hydration for student life.</p>
+      <nav class="footer-nav">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
